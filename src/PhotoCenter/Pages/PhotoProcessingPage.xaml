@@ -1,0 +1,97 @@
+﻿<Page x:Class="PhotoCenter.Pages.PhotoProcessingPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:PhotoCenter.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PhotoProcessingPage" Loaded="Page_Loaded">
+
+
+    <ScrollViewer VerticalScrollBarVisibility="Auto"
+                  HorizontalScrollBarVisibility="Disabled">
+        <Grid>
+            <!-- 10 строк -->
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- 10 столбцов -->
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+
+            <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="10" Text="Обработка фотографий" FontSize="28" FontWeight="Bold" HorizontalAlignment="Center"  VerticalAlignment="Center"/>
+
+            <Border Grid.Row="1" Grid.Column="2" Grid.ColumnSpan="6" Background="White" BorderBrush="#E0E0E0" BorderThickness="1" CornerRadius="8" Padding="15">
+                <StackPanel>
+                    <TextBlock Text="Выберите клиента:" FontWeight="SemiBold" Margin="0,0,0,8"/>
+                    <ComboBox x:Name="ClientCombo" DisplayMemberPath="FullName"  SelectedValuePath="User_id" SelectionChanged="ClientCombo_SelectionChanged" Height="36" Width="300"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Row="2" Grid.Column="2" Grid.ColumnSpan="6"  Background="White" BorderBrush="#E0E0E0" BorderThickness="1"  CornerRadius="8" Padding="15" Margin="0,15,0,0">
+                <StackPanel>
+                    <TextBlock Text="Выберите заказ:" FontWeight="SemiBold" Margin="0,0,0,8"/>
+                    <ComboBox x:Name="OrderCombo"  DisplayMemberPath="DisplayText"  SelectedValuePath="Order_id"   SelectionChanged="OrderCombo_SelectionChanged" Height="36" Width="300"/>
+                </StackPanel>
+            </Border>
+
+            <Border Grid.Row="3" Grid.RowSpan="5" Grid.Column="1" Grid.ColumnSpan="8"  Background="White" BorderBrush="#E0E0E0" BorderThickness="1" CornerRadius="8" Padding="15" Margin="0,15,0,0">
+                <StackPanel>
+                    <TextBlock Text="Добавьте фотографии:" FontWeight="SemiBold" Margin="0,0,0,8"/>
+                    <StackPanel Orientation="Horizontal" Margin="0,0,0,12">
+                        <Button Content="Выбрать файлы"  Click="SelectFilesButton_Click"   Padding="12,6" Margin="0,0,10,0"/>
+                        <TextBlock x:Name="FilesCountText"  VerticalAlignment="Center" Foreground="#7F8C8D"/>
+                    </StackPanel>
+
+                    <TextBlock Text="Предварительный просмотр:" FontWeight="Medium" Margin="0,10,0,6"/>
+                    <ScrollViewer MaxHeight="265" VerticalScrollBarVisibility="Auto">
+                        <ItemsControl x:Name="PreviewList">
+                            <ItemsControl.ItemsPanel>
+                                <ItemsPanelTemplate>
+                                    <WrapPanel Orientation="Horizontal" />
+                                </ItemsPanelTemplate>
+                            </ItemsControl.ItemsPanel>
+                            <ItemsControl.ItemTemplate>
+                                <DataTemplate>
+                                    <Border Background="#F8F9FA"  BorderBrush="#DDE2E6" BorderThickness="1" CornerRadius="6"  Margin="4"  Width="135" Height="135" ToolTip="{Binding FileName}">
+                                        <StackPanel>
+                                            <Image Source="{Binding Thumbnail}"  Width="100" Height="80"   Stretch="Uniform"  HorizontalAlignment="Center"  Margin="0,4"/>
+                                            <TextBlock Text="{Binding ShortFileName}"    FontSize="10"  TextTrimming="CharacterEllipsis"  HorizontalAlignment="Center"  Margin="0,4,0,0"/>
+                                            <Button Content="Удалить"  Click="RemovePhotoButton_Click" Tag="{Binding}" FontSize="10" Padding="2,1" Margin="0,4,0,0" Background="Transparent" Foreground="Red"  BorderThickness="0"/>
+                                        </StackPanel>
+                                    </Border>
+                                </DataTemplate>
+                            </ItemsControl.ItemTemplate>
+                        </ItemsControl>
+                    </ScrollViewer>
+                </StackPanel>
+            </Border>
+
+            <StackPanel Grid.Row="8" Grid.Column="3" Grid.ColumnSpan="4" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20">
+                <Button Content="Сбросить" Click="ResetButton_Click"  Style="{StaticResource GrayButton}" Padding="16,10" Margin="0,0,12,0"/>
+                <Button x:Name="UploadButton" Content="Загрузить и завершить"  Click="UploadAndFinishButton_Click" Style="{StaticResource GreenButton}"  Padding="16,10"/>
+            </StackPanel>
+        </Grid>
+    </ScrollViewer>
+</Page>

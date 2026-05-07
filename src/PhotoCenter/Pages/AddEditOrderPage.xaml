@@ -1,0 +1,61 @@
+﻿<Page x:Class="PhotoCenter.Pages.AddEditOrderPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:PhotoCenter.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"  x:Name="ThisPage"
+      Title="AddEditOrderPage">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="10"  Text="Заказ" FontSize="24" FontWeight="Bold" HorizontalAlignment="Center" VerticalAlignment="Center"/>
+
+
+        <TextBlock Grid.Row="1" Grid.Column="2" Text="Клиент:" FontSize="14" FontWeight="SemiBold"/>
+        <ComboBox Grid.Row="1" Grid.Column="3" Grid.ColumnSpan="4" ItemsSource="{Binding AvailableUsers, ElementName=ThisPage}"  SelectedValue="{Binding User_id}"   SelectedValuePath="User_id"   DisplayMemberPath="FullName" Style="{StaticResource ComboBoxStyle}"/>
+
+        <TextBlock Grid.Row="2" Grid.Column="2" Text="Услуга:" FontSize="14" FontWeight="SemiBold"/>
+        <ComboBox x:Name="ServiceComboBox"  Grid.Row="2" Grid.Column="3" Grid.ColumnSpan="4"  ItemsSource="{Binding AvailableServices, ElementName=ThisPage}"   DisplayMemberPath="Name"  Style="{StaticResource ComboBoxStyle}"  SelectionChanged="ServiceComboBox_SelectionChanged"/>
+
+        <TextBlock Grid.Row="3" Grid.Column="2" Text="Дата:" FontSize="14" FontWeight="SemiBold"/>
+        <DatePicker x:Name="DatePicker" Grid.Row="3" Grid.Column="3" Grid.ColumnSpan="4"   SelectedDate="{Binding Date}" Style="{StaticResource DatePickerStyle}"/>
+
+        <TextBlock Grid.Row="4" Grid.Column="2" Text="Статус:" FontSize="14" FontWeight="SemiBold"/>
+        <ComboBox Grid.Row="4" Grid.Column="3" Grid.ColumnSpan="4" ItemsSource="{Binding AvailableStatuses, ElementName=ThisPage}" SelectedValue="{Binding Status_order_id}" SelectedValuePath="Status_order_id" DisplayMemberPath="Name"  Style="{StaticResource ComboBoxStyle}"/>
+
+        <TextBlock Grid.Row="5" Grid.Column="2" Text="Тип оплаты:" FontSize="14" FontWeight="SemiBold"/>
+        <ComboBox x:Name="PaymentTypeComboBox" Grid.Row="5" Grid.Column="3" Grid.ColumnSpan="4" ItemsSource="{Binding AvailablePaymentTypes, ElementName=ThisPage}" DisplayMemberPath="Name" Style="{StaticResource ComboBoxStyle}"  SelectionChanged="PaymentTypeComboBox_SelectionChanged"/>
+
+        <TextBlock Grid.Row="6" Grid.Column="2" Text="Сумма:" FontSize="14" FontWeight="SemiBold"/>
+        <TextBox Grid.Row="6" Grid.Column="3" Grid.ColumnSpan="4" Text="{Binding General_sum, StringFormat='{}{0:F0} ₽'}"  IsReadOnly="True"  Background="#F0F0F0"/>
+        <Button Grid.Row="8" Grid.Column="3" Grid.ColumnSpan="4" Content="Сохранить" Style="{StaticResource YellowButton}"  Click="SaveButton_Click"  Padding="12,6"/>
+    </Grid>
+</Page>

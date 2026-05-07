@@ -1,0 +1,73 @@
+﻿<Page x:Class="PhotoCenter.Pages.MenuPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:PhotoCenter.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="MenuPage">
+
+    <Grid Background="DarkGray">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+            <ColumnDefinition Width="*"></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Image Grid.Column="1" Grid.ColumnSpan="2" Source="/Images/logo.jpg"></Image>
+
+        <Grid Grid.Column="5" Grid.ColumnSpan="3" Background="DarkGray" Name="GuestGroup">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button Grid.Column="0" Content="Главная" Background="Yellow" Click="MainPageButton_Click" Margin="2"/>
+            <Button Grid.Column="1" Content="О нас" Background="Yellow" Click="AboutUsButton_Click" Margin="2"/>
+            <Button Grid.Column="2" Content="Контакты" Background="Yellow" Click="ContactsButton_Click" Margin="2"/>
+        </Grid>
+
+        <Grid Grid.Column="3" Grid.ColumnSpan="5" x:Name="AuthGroup" Visibility="Collapsed" Background="DarkGray">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button Grid.Column="2" Content="Мой профиль" Background="Yellow" Click="ProfileButton_Click" Margin="2"/>
+            <Button Grid.Column="3" Content="Мои заказы" Background="Yellow" Click="OrderButton_Click" Margin="2"/>
+            <Button Grid.Column="4" Content="Заказать услугу" Background="Yellow" Click="OrderServiceButton_Click" Margin="2"/>
+            <Button Grid.Column="5" Content="Выйти" Background="Red" Click="LogoutButton_Click" Margin="2"/>
+        </Grid>
+
+        <Grid Grid.Column="3" Grid.ColumnSpan="5" x:Name="AdmibGroup" Visibility="Collapsed" Background="DarkGray">
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+                <ColumnDefinition Width="*"/>
+            </Grid.ColumnDefinitions>
+            <Button Grid.Column="1" Content="Заказы" Name="OrderAdminButton" Click="OrderAdminButton_Click" Background="Yellow"  Margin="2"/>
+            <Button Grid.Column="2" Content="Клиенты" Name="ClientButton" Click="ClientButton_Click" Background="Yellow"  Margin="2"/>
+            <Button Grid.Column="3" Content="Услуги" Name="ServiceAdminButton" Click="ServiceAdminButton_Click" Background="Yellow" Margin="2"/>
+            <Button Grid.Column="4" Content="Статистика" Name="StatisticButton" Click="StatisticButton_Click" Background="Yellow"  Margin="2"/>
+            <Button Grid.Column="5" Content="Обработка фото" Name="ProcessingPhotoButton" Click="ProcessingPhotoButton_Click" Background="Yellow"  Margin="2"/>
+            <Button Grid.Column="6" Content="Аналитика" Name="RatingAnalyticsButton" Click="RatingAnalyticsButton_Click" Background="Yellow"  Margin="2"/>
+            <Button Grid.Column="7" Content="Выйти" Background="Red" Click="LogoutButton_Click" Margin="2"/>
+        </Grid>
+
+    </Grid>
+</Page>

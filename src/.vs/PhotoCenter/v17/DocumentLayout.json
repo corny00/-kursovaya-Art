@@ -1,0 +1,1641 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\bin\\Debug\\connectionString.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoCenter\\bin\\Debug\\connectionString.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\servicepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\servicepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\ratinganalyticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ratinganalyticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\serviceratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\serviceratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\userpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\userpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\statisticpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\statisticpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\ratinganalyticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ratinganalyticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\statisticpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\statisticpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\ratinganalyticspresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\ratinganalyticspresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\allservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\allservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\windows\\servicereviewswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\servicereviewswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\allservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\allservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\windows\\servicereviewswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\servicereviewswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\servicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\servicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\statusorderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\statusorderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\statisticpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\statisticpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\sqlexecutequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\sqlexecutequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\windows\\reviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\reviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\servicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\servicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\orderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\orderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\orderdisplaypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\orderdisplaypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\lastorderdateconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\lastorderdateconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\windows\\reviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\reviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\reviewpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\reviewpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\monthlyreportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\monthlyreportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\serviceadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\serviceadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\clientsummarypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\clientsummarypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\orderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\orderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\serviceadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\serviceadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\myphotospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\myphotospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\myphotospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\myphotospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\photopresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\photopresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\photoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\photoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\photoprocessingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\photoprocessingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\photoprocessingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\photoprocessingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\ordercheckoutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordercheckoutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\ordercheckoutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordercheckoutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\photoprocessingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\photoprocessingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\ordersuccesspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordersuccesspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\paymenttypepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\paymenttypepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\typepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\typepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\bookingselectionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\bookingselectionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\bookingpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\bookingpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\bookingselectionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\bookingselectionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\addeditservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\paymentpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\paymentpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\editprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\editprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\addeditorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\addeditclientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditclientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\monthlyreportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\monthlyreportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\monthlyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\monthlyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\editprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\editprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\ordersuccesspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordersuccesspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\addeditclientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditclientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\categorypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\categorypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\order_position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\order_position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\addeditorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\status_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\type_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\type_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\rolepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\rolepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\profilepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\profilepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\addeditservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\authorization_data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\authorization_data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\presenter\\databaseconnectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\databaseconnectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\image_in_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\image_in_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\status_booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\type_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\type_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\status_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\category_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\category_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\contactspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\contactspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\pages\\aboutuspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\aboutuspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\status_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\photocenter\\models\\type_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\type_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MenuPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MenuPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MenuPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T15:46:10.373Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ServiceRatingItem.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:37:54.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RatingAnalyticsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T14:15:26.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ServicePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAgwCMAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T14:39:34.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\UserPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\UserPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\UserPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\UserPresenter.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAUwCAAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:21:34.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "connectionString.txt",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "RelativeDocumentMoniker": "PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "RelativeToolTip": "PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-02-03T15:27:45.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StatisticPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\StatisticPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\StatisticPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T12:14:14.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T16:11:02.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MenuPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwH0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:52:30.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RatingAnalyticsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAswDAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:29:41.489Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RatingAnalyticsPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T14:38:22.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "StatisticPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAUwCYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T16:49:01.116Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Booking.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Booking.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:40:37.403Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "ContactsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ContactsPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ContactsPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ContactsPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ContactsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T17:38:02.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderCheckoutPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAAwGQAAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:36:40.56Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ServiceReviewsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T13:56:32.716Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ServiceReviewsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T13:56:00.853Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "StatusOrderPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T17:00:11.781Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ServicePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "ViewState": "AgIAAHcAAAAAAAAAAAAQwJcAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:40:52.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AllServicePage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AllServicePage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AllServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T18:05:26.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AllServicePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAgwFUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:29:33.207Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "StatisticPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:32:20.783Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "SqlExecuteQuery.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:30:53.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Service.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Service.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Service.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:41:32.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ReviewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-16T13:03:16.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\App.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\App.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\App.xaml",
+              "RelativeToolTip": "PhotoCenter\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T15:05:42.722Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\App.config",
+              "RelativeDocumentMoniker": "PhotoCenter\\App.config",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\App.config",
+              "RelativeToolTip": "PhotoCenter\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-02-03T16:37:18.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "OrderPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "ViewState": "AgIAAIoBAAAAAAAAAAA1wJkBAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:57:46.171Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "LastOrderDateConverter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwA0AAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:09:04.534Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "OrderDisplayPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwD4AAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:36:03.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ServicePage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServicePage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T12:48:14.893Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ClientSummaryPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T16:10:29.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ServiceAdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T13:37:42.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:04:01.258Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "OrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T11:51:53.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReviewWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAAAjwDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T13:05:39.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ReviewPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwF4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:59:59.237Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Review.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-16T12:59:07.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "MonthlyReportPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T11:29:56.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\App.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:19:20.137Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "AddEditServicePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAnwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:18:32.071Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "TimeSlot.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\TimeSlot.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\TimeSlot.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\TimeSlot.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\TimeSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T15:53:54.054Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T12:07:00.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ClientPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T11:55:55.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "OrderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAqwC0AAABLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T16:24:50.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ServiceAdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAwKQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:38:28.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AddEditClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAkwFcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T16:05:19.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "CategoryPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T14:39:00.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\User.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvwwAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:40:03.747Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "AddEditServicePage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T18:25:34.634Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Image_in_order.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Image_in_order.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Image_in_order.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Image_in_order.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Image_in_order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:42:37.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T13:02:17.583Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "MyPhotosPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAIwEkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:59:03.981Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PhotoProcessingPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAnwGQAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:16:10.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrderCheckoutPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T07:32:38.629Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T17:57:17.383Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Image.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Image.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Image.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwAoAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:41:10.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "PhotoPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAYwPAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:48:58.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PhotoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAQwBAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T07:48:11.802Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "MyPhotosPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T07:51:42.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AuthPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AuthPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AuthPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T15:44:27.68Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "EditProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T09:25:25.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "OrderSuccessPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwC0AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T08:34:13.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Order_position.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Order_position.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Order_position.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Order_position.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Order_position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:42:16.044Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\AppState.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\AppState.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\AppState.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\AppState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:57:41.584Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "PhotoProcessingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowA4AAAB9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-15T08:16:39.11Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "OrderSuccessPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-07T08:30:45.347Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAwDoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T09:15:16.212Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "PhotoProcessingPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-15T08:10:57.619Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T17:23:37.197Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "MonthlyReportPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T11:31:55.641Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "TypePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\TypePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\TypePresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\TypePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\TypePresenter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T14:39:28.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "BookingSelectionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "ViewState": "AgIAAIoAAAAAAAAAAADwv5MAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:05:16.38Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "AddEditClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-06T15:51:54.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "AuthPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAuwDQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:42:18.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Post.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:36:19.187Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "PaymentTypePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T18:31:50.64Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "BookingPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-13T16:06:58.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "BookingSelectionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-13T15:56:49.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Order.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Order.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:42:01.389Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "PhotoCenter\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T15:04:06.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "PaymentPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAoAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T19:15:54.574Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "EditProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAqwFUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T09:27:31.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "AddEditOrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-04T18:22:36.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Status_booking.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_booking.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_booking.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_booking.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:39:50.348Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "AboutUsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-03T17:22:45.549Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "MonthlyReport.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T11:31:28.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Worker.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Worker.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:41:48.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Authorization_data.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Authorization_data.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Authorization_data.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Authorization_data.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Authorization_data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:40:22.601Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "DatabaseConnectionString.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:22:44.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "Category_service.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Category_service.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Category_service.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Category_service.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Category_service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:36:06.483Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T16:18:05.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Type_service.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Type_service.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Type_service.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Type_service.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Type_service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:34:09.808Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Status_order.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_order.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_order.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_order.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:39:16.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "AddEditOrderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "ViewState": "AgIAAHAAAAAAAAAAAAAwwJIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T15:18:46.086Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "Status_payment.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_payment.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_payment.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_payment.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:39:27.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Payment.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Payment.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:40:53.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Type_payment.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Type_payment.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Type_payment.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Type_payment.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Type_payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:39:37.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Role.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:35:51.812Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "RolePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\RolePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\RolePresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\RolePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\RolePresenter.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAxwBQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-06T16:07:22.746Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "ProfilePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:01:20.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "Status_image.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_image.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_image.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Status_image.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:35:38.984Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Type_image.cs",
+              "DocumentMoniker": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Type_image.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Type_image.cs",
+              "ToolTip": "C:\\Users\\svetl\\Downloads\\PhotoCenter\\PhotoCenter\\PhotoCenter\\Models\\Type_image.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Type_image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T15:35:20.186Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

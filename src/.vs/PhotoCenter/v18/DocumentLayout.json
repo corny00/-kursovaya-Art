@@ -1,0 +1,1757 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\userpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\userpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\typepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\typepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\timeslot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\statusorderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\statusorderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\statisticpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\statisticpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\sqlexecutequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\sqlexecutequery.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\serviceratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\serviceratingitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\servicepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\servicepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\rolepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\rolepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\reviewpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\reviewpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\ratinganalyticspresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\ratinganalyticspresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\profilepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\profilepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\photoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\photoviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\photoprocessingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\photoprocessingviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\photopresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\photopresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\paymenttypepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\paymenttypepresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\paymentpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\paymentpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\orderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\orderpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\orderdisplaypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\orderdisplaypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\monthlyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\monthlyreport.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\lastorderdateconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\lastorderdateconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\databaseconnectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\databaseconnectionstring.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\clientsummarypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\clientsummarypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\categorypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\categorypresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\bookingpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\bookingpresenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\presenter\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\presenter\\appstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\windows\\servicereviewswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\servicereviewswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\windows\\servicereviewswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\servicereviewswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\windows\\reviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\reviewwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\windows\\reviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\reviewwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\windows\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\ratinganalyticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ratinganalyticspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|c:\\users\\savko\\downloads\\photocenter (3)\\photocenter\\photocenter\\pages\\ratinganalyticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ratinganalyticspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\registerpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\registerpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\serviceadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\serviceadminpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\serviceadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\serviceadminpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\servicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\servicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\servicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\servicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\profilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\profilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\photoprocessingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\photoprocessingpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\photoprocessingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\photoprocessingpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\ordersuccesspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordersuccesspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\ordersuccesspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordersuccesspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\orderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\orderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\orderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\ordercheckoutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordercheckoutpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\ordercheckoutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\ordercheckoutpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\myphotospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\myphotospage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\myphotospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\myphotospage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\monthlyreportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\monthlyreportpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\monthlyreportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\monthlyreportpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\menupage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\menupage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\statisticpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\statisticpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\statisticpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\statisticpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\editprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\editprofilepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\editprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\editprofilepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|c:\\users\\savko\\downloads\\photocenter (3)\\photocenter\\photocenter\\pages\\contactspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\contactspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\contactspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\contactspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\clientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\clientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\bookingselectionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\bookingselectionpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\bookingselectionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\bookingselectionpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\authpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\authpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\addeditservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\allservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\allservicepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\allservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\allservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\addeditservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditservicepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\addeditorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditorderpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\addeditorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditorderpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\addeditclientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditclientpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\addeditclientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\addeditclientpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|c:\\users\\savko\\downloads\\photocenter (3)\\photocenter\\photocenter\\pages\\aboutuspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\aboutuspage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\pages\\aboutuspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\pages\\aboutuspage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\post.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\authorization_data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\authorization_data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\order_position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\order_position.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\status_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\type_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\type_payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\image_in_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\image_in_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\status_booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_booking.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\type_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\type_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\status_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\category_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\category_service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\status_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\status_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\photocenter\\models\\type_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6EB281BC-4544-4571-89B2-79617D48D52F}|PhotoCenter\\PhotoCenter.csproj|solutionrelative:photocenter\\models\\type_image.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\bin\\Debug\\connectionString.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:PhotoCenter\\bin\\Debug\\connectionString.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SqlExecuteQuery.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\SqlExecuteQuery.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowBwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StatisticPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\StatisticPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatusOrderPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\StatusOrderPresenter.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TimeSlot.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\TimeSlot.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\TimeSlot.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\TimeSlot.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\TimeSlot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TypePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\TypePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\TypePresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\TypePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\TypePresenter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UserPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\UserPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\UserPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\UserPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\UserPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ServiceRatingItem.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ServiceRatingItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ServicePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ServicePresenter.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAADwv7IAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RolePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\RolePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\RolePresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\RolePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\RolePresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReviewPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ReviewPresenter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAF4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.046Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RatingAnalyticsPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\RatingAnalyticsPresenter.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAQwAsAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ProfilePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ProfilePresenter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PhotoViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PhotoViewModel.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAowCIAAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PhotoProcessingViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PhotoProcessingViewModel.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAowBEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "PhotoPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PhotoPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PaymentTypePresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PaymentTypePresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PaymentPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\PaymentPresenter.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "OrderPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\OrderPresenter.cs",
+              "ViewState": "AgIAAAYCAAAAAAAAAAAowBkCAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "OrderDisplayPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\OrderDisplayPresenter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAuwBUAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "MonthlyReport.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\MonthlyReport.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LastOrderDateConverter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\LastOrderDateConverter.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwBIAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "DatabaseConnectionString.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\DatabaseConnectionString.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ClientSummaryPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\ClientSummaryPresenter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CategoryPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\CategoryPresenter.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAgwCEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "BookingPresenter.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\BookingPresenter.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.094Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AppState.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\AppState.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Presenter\\AppState.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Presenter\\AppState.cs",
+              "RelativeToolTip": "PhotoCenter\\Presenter\\AppState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\App.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\App.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\App.xaml",
+              "RelativeToolTip": "PhotoCenter\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ServiceReviewsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ServiceReviewsWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ServiceReviewsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReviewWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ReviewWindow.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAewDgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ReviewWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "RelativeToolTip": "PhotoCenter\\Windows\\ReviewWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.004Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Windows\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAUwBkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.016Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Windows\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Windows\\MainWindow.xaml",
+              "RelativeToolTip": "PhotoCenter\\Windows\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "EditProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\EditProfilePage.xaml.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAAADIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "EditProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\EditProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "RatingAnalyticsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAowDEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:05.691Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "RatingAnalyticsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RatingAnalyticsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.94Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderCheckoutPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "AddEditOrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditOrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.098Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "AddEditClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditClientPage.xaml.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAAAFcAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "RegisterPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RegisterPage.xaml.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAAAgwEMAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\RegisterPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\RegisterPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\RegisterPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MainPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Service.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Service.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Service.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Service.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwB8AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:07.994Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "ServiceAdminPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServiceAdminPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAswCQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Review.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Review.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Review.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "StatisticPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\StatisticPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\StatisticPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.979Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MainPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB0AAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ServiceAdminPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServiceAdminPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ServicePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServicePage.xaml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAAACMAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ServicePage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ServicePage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ServicePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProfilePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ProfilePage.xaml.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAcwCMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "AllServicePage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AllServicePage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AllServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "AddEditServicePage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditServicePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MonthlyReportPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MonthlyReportPage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAowCIAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "AddEditOrderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditOrderPage.xaml.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProfilePage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ProfilePage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ProfilePage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ProfilePage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "PhotoProcessingPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml.cs",
+              "ViewState": "AgIAAJkAAAAAAAAAAADgv7AAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PhotoProcessingPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\PhotoProcessingPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.083Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "OrderSuccessPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderSuccessPage.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAmwDUAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "OrderSuccessPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderSuccessPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "OrderPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderPage.xaml.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAgwHkAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "OrderPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Authorization_data.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Authorization_data.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Authorization_data.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Authorization_data.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Authorization_data.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.106Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "AboutUsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AboutUsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "BookingSelectionPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\BookingSelectionPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "AuthPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AuthPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwCQAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 96,
+              "Title": "Image_in_order.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Image_in_order.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Image_in_order.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Image_in_order.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Image_in_order.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "OrderCheckoutPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\OrderCheckoutPage.xaml.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAqwDkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "MyPhotosPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MyPhotosPage.xaml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAowDEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "MyPhotosPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MyPhotosPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.068Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "AboutUsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AboutUsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AboutUsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AboutUsPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AboutUsPage.xaml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:49:10.985Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Post.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Post.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Post.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Post.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Post.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "StatisticPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\StatisticPage.xaml.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAADwvyQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 104,
+              "Title": "connectionString.txt",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "RelativeDocumentMoniker": "PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "RelativeToolTip": "PhotoCenter\\bin\\Debug\\connectionString.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAABbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-03-31T10:43:08.029Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "MonthlyReportPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MonthlyReportPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "MenuPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MenuPage.xaml.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAABcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.981Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "MenuPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\MenuPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\MenuPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\MenuPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "ContactsPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ContactsPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ContactsPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ContactsPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ContactsPage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T11:11:35.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ClientPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ClientPage.xaml.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAA4wEUAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\App.config",
+              "RelativeDocumentMoniker": "PhotoCenter\\App.config",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\App.config",
+              "RelativeToolTip": "PhotoCenter\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAasSURBVFhHxZdbTxtJFsf/VdVut9022MYGB2KGawAZh0zIbkSU1Wb3Kat9mLwgzVs\u002BQT5D9lvkK4yUN6RM9im7aFhFUQQZAkiExO4A7oAv0NNt3G73pWofEixgctnZsNqfdKR2d9Wpf9U5p1wF/J8hxw/379\u002Bn\u002B/v7F4IgyHLOs7Zts3a7fbr1F2CMoaurC/39/ZienvZHR0dNQsir2dnZXwgh/tn2OClgfn5eTiQSc5zzOQBzruvKvv/RPp\u002BEEIJoNIre3l7k83l7eHhYY4z9kE6nX4\u002BMjDQACEKIONXn\u002BOHevXthy7L\u002BEg6Hb8uyfDuZTIZjsdjJtp9FCAHTNNFqtcA5Ry6Xc/r7\u002B/V0Ov33aDT6LJlMrqmq\u002Bsvw8LBzsl9HwN27dxXXde90dXXdicVi342NjSkXL1482fazBEGA3d1d7O3toVarIZFIeJlMxhgcHFzv7u7\u002BSVXVfwghSpzz2q1bt9rHKyGddOJ5HgBAURQMDg4in8\u002Bf/PxZjsNlmiaazSZarVbIcZy0qqo3AYSEEC1FUaCqqgegCkAAAD3rCB9iyRhDKBT6j02SJDDGQAgB5xyu68KyLFosFuXt7e1xy7L\u002B2m63/8Q5LxiGERdCSPiUgPMgCAI0m03ouo5qtZo1DON6s9n8g\u002Bd5vw\u002BCYLzRaCTwvxSAD4kZBAHq9TpevXolVSqVadd1bxNCvgcwgfMUQClFd3c3crkc8vk8CoUCCoUCpqen0dfXB9/3aRAEySAILhJCRiil3TgrgFIKSZIgSRIo/W3aKKXIZDKYnJzEjRs3cPPmzY5dunQJqqpCkqSQEEIhhEQJIadzYGhoCDMzM5iamsLo6ChSqdSp5KKUgpBO1f4KQggikQhSqRQGBgZOWU9PD8Lh8Ef7UwDgnIfn5\u002BcTU1NT8YGBASWZTBIAODo6guM48DwPQrzfwD7m5JhQKIRIJIJ4PI6urq6ORSKRToWchQJApVLpVlV1OJvN9sfj8QRjjBiGgXK5jGq1ikaj0alzQshHHf230Hq93kUpHaeU/vng4OB3m5ub3ywuLrLHjx/j0aNHWFpawtbWFgzDgOu6wDmLoJzzbymleUrpiOd5vYZhREulEnnx4gWWlpbw7NkzrK\u002Bvo1wuwzRNeJ53vgJ83/8b5/wqIWS5r6/vp6GhofWrV6/66XQazWYTxWIRq6urWF5eRqlUgmEY5yvg\u002BfPn366srOQ1TfuGMeYmk8lSPB5/rqrqfiwWQ6vVwv7\u002BPt68eQNd12FZFvCFZPwt0CdPnnQvLy9f0nX9j6ZppoUQFcdx/inL8k4qlQJjDJZlYXd3F7VaDUdHR\u002Bc2OADQ169fY2trq3t9fX1kZWVl/OXLlyM7Ozt9hmFEbduG7/vwPA\u002B2bXdKEue5ApZloVarhUulUmpra2u4WCxOVCqVCcMwksdJFwQBfN\u002BH7/vgnHf2hPOARiIR2LaNYrHINE0b0HW9YJrm9cPDwwv1eh2u60II0ZmxEKIj4jxWgU5MTODChQuQZRm2bbNarRaqVCqybdv07Ew9z0Or1cJxaM6jGujly5cxNjaG3t5eSJKEdrvd2fmODxuMMXDOYZomqtUq9vb20Gw2OwK\u002BRgSdm5vD9evXMTs7i/HxcWSzWcRisVMmSRIcx4GmaVhZWcHTp0\u002Bh6zo4518tgvb09CykUqmFZDK5EI/HF8Lh8IIkSQuKovyYyWT\u002BNTMzU5\u002BcnPTT6TQ8z8O7d\u002B\u002BwsbGBtbU1bG5uwjTNr/qfkKLR6ANFUaAoSme5GWNIpVLRQqEwfOXKle93d3fH19bW4rquk0ajQYrFIoQQaLVaYIyhv78fqqpCCNE5BZ3Mn7O/TyJJkvTz8QwYYwiCAEEQIJPJKJOTk5VcLpcAYHieV5BlObG3t6ccHBygXC6Dcw5FUeA4DoaGhuC6Lo6OjnB4eAjOeWcQXdfhOO\u002BvA2cPOlIsFts/9eYDDx48CCUSCVuSpLDv\u002B74kSbIQYgRAptVqhW3bJuVyGdFoFLIstxOJhO04jlev1/n29jaCIOiIaDQanQsLpbQGwBBCtHH2XnCSa9eueUKI\u002BsbGxlIul/P6\u002BvoieB/nkOu6veVymViWhWKxCFVVzcHBwV3btq2dnR13dXW1s2nh/TIjEokcJ60hhCgFQWDhcwLwfjAOwNU07XU4HP4xm836QgiqqmqKUiprmoZQKITDw8O3b9\u002B\u002BfSzLsub7vuG6LnzfRxAEp/x9ONa1AViMMQ0nr2ZfQtM0hTF2p1qt3qlUKt8tLi4qq6urUBQFjLEFIcQDSZJ\u002Bfvjw4UdD\u002Bin\u002BDQ4qXbob7ugyAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-03-31T10:43:08.005Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "ContactsPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ContactsPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ContactsPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ContactsPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ContactsPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:07.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "AuthPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AuthPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AuthPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AuthPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "ClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\ClientPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\ClientPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\ClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "BookingSelectionPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\BookingSelectionPage.xaml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAkwDEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 95,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\User.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\User.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\User.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAADwvwwAAAArAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.051Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Order.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Order.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "Booking.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Booking.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Booking.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Booking.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Booking.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwAgAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "AddEditServicePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditServicePage.xaml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:08.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "AllServicePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AllServicePage.xaml.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwCUAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-31T10:43:07.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "AddEditClientPage.xaml",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "RelativeDocumentMoniker": "PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "RelativeToolTip": "PhotoCenter\\Pages\\AddEditClientPage.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-31T10:43:08.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "Image.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Image.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Image.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Image.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Image.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwAoAAAAdAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.068Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 97,
+              "Title": "Status_booking.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_booking.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_booking.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_booking.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_booking.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 101,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\App.xaml.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\App.xaml.cs",
+              "RelativeToolTip": "PhotoCenter\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAUYSURBVFhH7ZfLbxNXFId/996ZuePxxHbixGMSAsY8YpoEpDZGKmzY9BEJZReJBRK7qkD5C7qo\u002BA8qseiaBVJVFqUPqZEoYoFaQBGCKIlkK0QJJVaIhbE9tieedxeJXWM7FS9VXeST7ubqnDnfnLlz7wxBG9/8uhAXGT8uEP\u002BiIgpTe0ISAgL9WSD4zhHY4zNj2vP2nHeBtk8MBIMIcwZVYgCAlUIdmbwRf1a20mW9PvbLo7\u002BGfN/vyHtbCM7fkVsnvp7erw2r7JhA8IVuOmcertXAGckfGeDLsR7xVixI7zqG8eDRre/t1dXV1tQmiUQCiUQC6XTaGx0ddQghXntMA4JLv59tnRiK8PDBqLw/2Rf4BMSfWFg3oIjUPNQvlxMR9mif4sz1muvzs/fvOplMpjUVlFKoqgpN0zA2NmaPjIwUTdNc4JwXJyYm7FeCtyH46va3rRM9ElP6g8LA3jA/xhhJLr2oIywzHIrK7rgm5Q6HnLU4Crn5xw\u002B9J0\u002BetKbCtm2Iooienh4cPXp0M5FI5CilM5TS5Vqt9nJyctJu7wbDifNfAog0B0EfAYmCIGa6vlrcdMAIgSpROhwR1LiCwT7uHq5VKynbtlPBYDAVDAZTiqKkKKUpQkgKQEpV1STnPCpJUkmW5VooFKrMzc05169fd1sFCC7dnmqdSESl3sNR5cDBqDzpwj/x8FkNkQDD\u002BB4FHw3JOBihiIoWii8LKJfLzTzXdfH06VPkcjlsbGwgFAo5mqaVkslkNhwO31FVdYYxtswYK7Q\u002BDtK8wjY/PFiJU8aO1y1cfLnpTN1frSIaFPDhXgVH\u002Bjn29DAERcBzXXjeP920bRvz8/PNQSlFNBrF6Ogo\u002Bvr6/giHwz/KsnyfMbZ08uTJF41H0fE65Y0a1nUTBWNL8sR\u002BFacO9OADTUYsSMGpD8914ft\u002BeyoAwPd9\u002BL4P27ZRLBaxuLiI5eXlEV3Xz1qW9TnnfGxxcVFoxHcIBAGEGBDlLjQFSA1wJPtE9AcoAgJAsVVgJ4EGnufBNE0UCgXk8/nI2tpacmVlZW82m\u002B2dnZ1t1u0QSCjAsOxgKOBgOOhiX5giplDIzN8u7nUtTggBIQSMMQiCAEEQQCmF53nQdV1YXV1VstlsYGFhQWzdP7a2uxZOf3pa3awU42allPbt\u002BkhEVSBLDJQQYIfi2G69aZoAAM45BgYGoGkaNE2DJEmo1\u002BvO5uZmVtf1TLFYzMzNzTnoJnAqnVbLhRfxWqWcdm1zJNYfRUDmoJTsWLwBIQScc4RCoWZxTdPg\u002Bz5KpZJjGEa2Wq1mRFHcWWBwcFDN5/PxarWadhxnZGhoCKqqgrGO0FdoFA\u002BHw4jFYojFYk0By7KwsbHh1Ov1rGEYGUmSmgIda8AwDJimiXq9Dsuy4Hk7t70dSmlzDYii2ByMseYaaadDAAAcx4HneXD/5XV7X3QV\u002BC/ZFdgV2BXYFfh/CgjC1geL7/twXRe2bb/TaGzp3bb1jtNheno6LgjCcc75xUgkMjU\u002BPo7e3l6Iotge\u002BtrkcjksLS3Vq9XqT7qu35Qk6ea1a9fq6CZw7ty5GKV0VBCE85zzzzRNA\u002BcclHZt1mtRqVRQKpVMy7JmTNOcCYVCv129etVEN4ELFy70Aki6rnvGcZyPG0dy6xfwm7J9PFuU0nsA7um6/ueNGzcsdBO4fPkyt2077Pt\u002BwrbtuGEYcBwHrvvK/8QbwTmHKIqeKIrPRVFcj8fj61euXHn7O3qf/A23J1ju9dUVZgAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "Order_position.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Order_position.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Order_position.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Order_position.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Order_position.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.078Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Worker.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Worker.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Worker.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Worker.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 100,
+              "Title": "Category_service.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Category_service.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Category_service.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Category_service.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Category_service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 98,
+              "Title": "Type_service.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Type_service.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Type_service.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Type_service.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Type_service.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 99,
+              "Title": "Status_order.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_order.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_order.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_order.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAKAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.115Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "Status_payment.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_payment.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_payment.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_payment.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.118Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Payment.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Payment.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxMAAAAFAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "Type_payment.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Type_payment.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Type_payment.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Type_payment.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Type_payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 94,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Role.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Role.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Role.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Role.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.121Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 102,
+              "Title": "Status_image.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_image.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Status_image.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Status_image.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Status_image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 103,
+              "Title": "Type_image.cs",
+              "DocumentMoniker": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Type_image.cs",
+              "RelativeDocumentMoniker": "PhotoCenter\\Models\\Type_image.cs",
+              "ToolTip": "C:\\Users\\savko\\Downloads\\PhotoCenter (3)\\PhotoCenter\\PhotoCenter\\Models\\Type_image.cs",
+              "RelativeToolTip": "PhotoCenter\\Models\\Type_image.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAoAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAcBSURBVFhH7ZbLb5TXGcafc/kuM/PNjGfGYw92KQPYgLABuYVYSZAiJ5vmolSqBOus2k3/gWzCLtnlL\u002Bim20Rqg6I2TRsRoRi3qAYbDK6BsQ2DPR7GM/PN/budSzcdt1CparMtv9V7Fud9Hp33fc85wEte8v8O\u002BdfF8vKyEY6FfLOyaZSaJZQaJTxqPgIANNFEFlnwBNfZsazsJrvh9YXrAgC01rxSqZhfbX/FHtQf4NqzaxJAtPzzZQXAurpxlX2\u002B/DkJzCDabm2LW7\u002B4FQ016TDQWlM\u002BwjOhDItO0jmnuJrrq/4c5XRugMEcB5\u002BjnM4ljeSs1bOmJioTI8O9nU4nLW153IgZs6EVziqhptI0nXXhOm7fnSaCnI3ZsXMtv1V0O24GV/6py4fB/fv3ORzMaqFfh8RFACZhBBISUksopaAMBSVUk1lsU0JeBVAHAAFxkmr6U6LIFBUUWulNzvif0EdNC/1BpKJpoYWhlV7kjN84jdOL61gPMSzBve17BZ/602W3/GbDa7zWDJo/qvaqRsNrQEoJACCUwGIWLGbVbMNeMw3z1x/Of3hDQJx8WH\u002B4sNvZ/cnqs9UfPmw\u002BxNr\u002BWtli1tKFyQuN\u002BYn5nz1pPzlye\u002B82r/Vrt9t\u002Be0lzfc2gxqP1X65XOQD48ItBFLxdG9ReLbfLp3Z7u1mDGjRrZ9Wh5CHhmI4yqQkFBamlKZQw4jxuCSoKEHh7v7//\u002Bmp19cRGcyO9091BJCJbKBFbra56Tb953Iu8dK1fY4NoMKOhCRRohCgAUKUAUGqU0lutraPVfnWyE3ZGtNZkPDEencydrE8kJxYLTuF3hXjh6mhs9GrGyvzBMZw/O6ZTYZz5hJCqwYx6KpbykmZSxo24JJR4jLB6wkhUx\u002BPjfsbKaJvZmhHWB9AkhNSYYoODHthqb1lCi5HGoJEMZGDa3I4KiUJzOjO9SSj51mLWjslM35c\u002BBsHAB0HLsq1dT3gDrvnfElZi8kj6yAnXd9PdqIu97l7L4EapmCk2zubPni53y1nXd0kgg3oowydEk4dSShcAGADk382frHv1C57wCiYzrfH4eHcmP1M6P3H\u002BZtbOfqG1/ktLt9Y01RsRokcC4qm6r1rzc/ODuB3fMamZHEuMneoG3dFBNJDldnkrF8/98eO3Pr53Jn/mfCCCsd3eLg1ksNwJO99JIq\u002BVWqUmrkNTAKh0K6j2qhBSgFM\u002BiJmxsie9byxu/caxnMczh2c6C0cX/IWjC/47J94JLs9eDi9duqT\u002B0cQ8iiIeyYgKLaCUIgCo0oo3e00jlCGRWkJpBQ1NiSbcFCZ/A29QDO\u002BBrtdFN\u002BgCADjlvs3tWq1fu5VKpW6kUqk6IUTg36HDOa8Nake23e1UrVczXN/lQotUL\u002BgVv3zw5fRKdSVZ7pRZL\u002BhRL/IyCmpSEnlsL7k3gmEPMMZACQUlFIwwcMLBGHtR8EUs9FHUQn9Q6VZeXSwvTm00Npy93h4CGRwPZeh8vfV1cGf/TjGUoeV6LvWEN6u1NjXRGVD8FkCdAkDcjCNhJgAAvvTR9JuoD\u002BovCj7H06dPtVQy0ND7nPFG0kr6julIm9uSgPiMsGbMiNXy8XyQttLaZKZmhA00dAsEdQrqYXgCuXgORBNQQuFFHql0K5RSal759opdLBZRRPFA2Is83Qt7unO4Iw/j8LNGu/FNLpbT5wrnRqSWRGtNmoPmE8uwvrsweaH\u002ByqFXslutLUMoYSilSoEI/iq1vC6k2DkwMDM6A6UVXM9FL\u002BxZtUFtzOHOPBzwRDsBGZMwmYle2EMn6Phdv9taurlUmpmfqXHw0og94kDDzNiZyaSZBCOsYhv28pnCGXcqMzXSCTs/iBtxbnFrTVN9Rwu9SU3aPjBwLH0sEFq0tNLdUIS2lHKMGGTej/zDrUELSimY3IQvfAQiaIU6fKKk6hFCdgA06/X6gziLy7SRziSNJCilrZSRevzeqfcGXHBrp7uTiVkxahjGrkWsnfUj6w1chjwwMD023Y6iaLsX9gq\u002B8J1e2MtzxnOBCJQbuogQwaAGpJYQWjwTStyVSq4Ny5LL5faq96v749lxcrt5G1E90qnxlCw4BQ1gsbvapbqt0Yk6cn1iXQ3FMXyMbm7fLEQqmi41Sm82/MZrrUHrx/vevtEO2mCEgVEGgxqIG3HY3K7FjfgapfRXH7310e\u002BHib4vBx\u002BSz\u002B59ZuZ47mLbb190fffi3Wd3zY3GBlzfhVACnHLknTyysWxzzB7bNKn5xSfvfnLj\u002BXT/OwcGtNZ0aXNpdL\u002BzP1qP6qNrtTW6Ud9Ay29BCAFwoOAUkLfz4WhitKeEqnz6/qf/eVb/Cw5\u002BJoQQZbUslyr62NLWqud5KzKUK4KKFfSxAoqVYBCsUIOuJUSilEwmW8\u002BneslLXvL9\u002BDt1TuMYlqCcPAAAAABJRU5ErkJggg==",
+              "WhenOpened": "2026-03-31T10:43:08.128Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
